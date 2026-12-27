@@ -1,0 +1,10 @@
+requirement,threshold,georgia_value,status
+Person identifier stable across extracts,"100% present, unique",25835 unique of 25835,Pass
+Outcome definition documented,Written definition + window,"GA fingerprintable arrest, 3-year window",Pass
+Risk score completeness,>= 98%,98.2%,Pass
+Supervision level completeness,>= 98%,93.3%,Fail
+Offense completeness,>= 98%,87.3%,Fail
+Drug-test capture documented,Tested vs not-tested distinguished,20.0% no record,Fail
+Demographics for fairness audit,"Race, gender, age present",Present but race limited to Black/White,Partial
+Point-in-time event dates,Event-level timestamps,Whole-episode aggregates only,Fail
+Release date for time-based validation,Present,Not in public file,Fail

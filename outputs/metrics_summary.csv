@@ -1,0 +1,17 @@
+key,value
+rows,25835.0
+columns_raw,54.0
+rearrest_3yr_rate,0.5769
+rearrest_year1_rate,0.299
+auc_dayone_logit,0.7267
+auc_dayone_hgb,0.7328
+auc_retrospective_hgb,0.8178
+brier_dayone_hgb,0.2043
+tier_people_Stable,7027.0
+tier_rate_Stable,40.8
+tier_people_Employment support,4679.0
+tier_rate_Employment support,67.5
+tier_people_Treatment & housing attention,7055.0
+tier_rate_Treatment & housing attention,56.8
+tier_people_High need,7074.0
+tier_rate_High need,68.9

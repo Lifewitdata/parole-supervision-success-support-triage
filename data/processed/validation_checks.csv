@@ -1,0 +1,6 @@
+check,result,expected,status
+Row count,25835,25835,Pass
+Unique person IDs,25835,25835,Pass
+Outcome consistency (any-year = within-3-years),25835,25835,Pass
+Tier assignment coverage,25835,25835,Pass
+Employment share within 0-1,25373,25373,Pass
